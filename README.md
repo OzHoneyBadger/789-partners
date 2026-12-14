@@ -25,7 +25,9 @@ clients/
 
 | Client | Lead | Status | Folder |
 |---|---|---|---|
-| _none yet_ | | | |
+| Pontive | | Active | [clients/pontive](clients/pontive) |
+| Uncapt | | Active | [clients/uncapt](clients/uncapt) |
+| Reo Gro | | Active | [clients/reo-gro](clients/reo-gro) |
 
 ## House rules
 
