@@ -25,9 +25,9 @@ clients/
 
 | Client | Lead | Status | Folder |
 |---|---|---|---|
-| Pontive | | Active | [clients/pontive](clients/pontive) |
-| Uncapt | | Active | [clients/uncapt](clients/uncapt) |
-| Reo Gro | | Active | [clients/reo-gro](clients/reo-gro) |
+| Pontive | Francois | Active | [clients/pontive](clients/pontive) |
+| Uncapt | Gerhard | Active | [clients/uncapt](clients/uncapt) |
+| Reo Gro | Gerhard | Active | [clients/reo-gro](clients/reo-gro) |
 
 ## House rules
 

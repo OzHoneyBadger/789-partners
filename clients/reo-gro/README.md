@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | **Status** | Active |
-| **789 lead** | Francois / Gerhard |
+| **789 lead** | Gerhard |
 | **Since** | YYYY-MM |
 | **Industry** | |
 | **Website** | |

@@ -22,9 +22,9 @@
 | Competitor | Notes |
 |---|---|
 | Kinde | Pontive is more feature-rich; Kinde has no fine-grained authorisation |
-| Deosco | Something else (to clarify) |
+| Descope | Something else |
 | Metronome | Good billing engine |
-| Chargebee | _(no notes yet)_ |
+| Chargebee | Subscription billing competitor |
 
 ## Fundraising and runway
 - Didn't start a round in September: feedback was that it was "just an idea", despite 18 months of building.

@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | **Status** | Active |
-| **789 lead** | Francois / Gerhard |
+| **789 lead** | Francois |
 | **Since** | 2026-12 |
 | **Industry** | SaaS / developer infrastructure (billing, authorisation, authentication) |
 | **Website** | |
